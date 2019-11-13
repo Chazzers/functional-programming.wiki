@@ -26,3 +26,14 @@
 * Try installing rollup
 * Try making Rollup work (It worked)
 * Clean data assignment
+
+## Day 5
+
+* Update Wiki
+* Transform clean data assignment code to functional programming concepts
+
+## Day 6
+
+* Attended Lecture (made notes)
+* Attended D3 (Data Driven Documents) Workshop
+* Messing around with drawing svg's in html
